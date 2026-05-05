@@ -1,0 +1,683 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+}
+
+/* Full hero section */
+.hero-section{
+    min-height:100vh;
+    background-image: url("images/background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 15px 80px;
+}
+
+.top-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* left logo */
+.logo{
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+}
+
+hr{
+    margin-top:15px;
+    margin-bottom:25px;
+    border:1px solid white;
+}
+
+/* Navigation */
+nav{
+    display:flex;
+    gap:20px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    background:#355E3B;
+    padding:10px 20px;
+    border-radius:20px;
+}
+
+/* Main hero content */
+.hero-content{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:60px;
+}
+
+/* Left text */
+.text-section{
+    width:55%;
+    color:white;
+}
+
+.text-section h1{
+    font-size:80px;
+    margin-bottom:20px;
+    font-weight:bold;
+}
+
+.text-section h1 span{
+    color:#ffc40c;
+}
+
+.text-section h2{
+    color:#b7d77a;
+    font-size:30px;
+    margin-bottom:20px;
+    font-weight:bold
+}
+
+.text-section h3{
+    font-size:25px;
+    color:white;
+    margin-bottom:20px;
+}
+
+.text-section p{
+    font-size:20px;
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+/*Button*/
+.home-btn{
+    display:inline-block;
+    background:#355E3B;     
+    color:white;
+    padding:10px 25px;
+    font-size:16px; 
+    border-radius:25px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;     
+}
+
+/*hover*/
+.home-btn:hover{
+    background:#9FE870;     
+    color:#0b3d2e;       
+}
+
+/* Social icons */
+.social-icons{
+    margin-top:20px;
+}
+
+.social-icons a{
+    color:white;
+    font-size:35px;
+    margin-right:20px;
+}
+
+/* Right image */
+
+.image-section img{
+    width:450px;
+    height:550px;
+    object-fit:cover;
+    border-radius:40px;
+    border:5px solid #355E3B;
+}
+
+nav a:hover{
+    background:#4e7a56;
+}
+
+.social-icons a:hover{
+    color:#b7d77a;
+}
+
+
+/* ABOUT PAGE */
+.about-page{
+    min-height:100vh;
+    background-image: url("images/about background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding:15px 80px;
+}
+
+/* intro section */
+.about-intro{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-top:50px;
+    gap:60px;
+}
+
+/* left image */
+.about-image img{
+    width:420px;
+    height:500px;
+    object-fit:cover;
+    border-radius:30px;
+    border:5px solid #355E3B;
+}
+
+/* right text */
+.about-text{
+    width:55%;
+    color:white;
+}
+
+.about-text h1{
+    font-size:70px;
+    color: #7CFC00;
+    margin-bottom:25px;
+    font-weight:bold;
+}
+
+.about-text p{
+    font-size:20px;
+    line-height:1.8;
+    margin-bottom:20px;
+    max-width:700px;
+}
+
+/* cards section */
+.about-cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-top:60px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:420px;
+    background:#1f1f1f;
+    color:white;
+    padding:25px;
+    border-radius:20px;
+}
+
+.card h2{
+    font-size:22px;
+    color:#9FE870;
+    margin-bottom:15px;
+}
+
+.card p{
+    font-size:18px;
+    line-height:1.6;
+    text-align: justify;
+}
+
+/* Gallery title */
+.gallery-title{
+    text-align:center;
+    color:#7CFC00;
+    font-size:50px;
+    margin-top:80px;
+    margin-bottom:20px;
+    font-weight:bold;
+}
+
+/* Gallery paragraph */
+.gallery-text{
+    text-align:center;
+    color:white;
+    font-size:18px;
+    line-height:1.8;
+    max-width:900px;
+    margin:0 auto 50px auto;
+}
+
+/* Gallery layout */
+.about-gallery{
+    display:grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap:50px 30px;
+    justify-items:center;
+    margin-top:40px;
+    padding-bottom:80px;
+}
+
+/* Each snake item */
+.snake-item{
+    text-align:center;
+    color:white;
+    max-width:450px;
+}
+
+/* Circle images */
+.snake-item img{
+    width:280px;
+    height:280px;
+    object-fit:cover;
+    border-radius:50%;
+    border:5px solid #355E3B;
+    transition:0.3s;
+}
+
+/* Snake name */
+.snake-item h3{
+    margin-top:18px;
+    font-size:24px;
+    color:#9FE870;
+    font-weight:bold;
+}
+
+/* Snake description */
+.snake-item p{
+    margin-top:8px;
+    font-size:17px;
+    line-height:1.6;
+    text-align:justify;
+    max-width:400px;
+}
+
+/* Hover effect */
+.snake-item img:hover{
+    transform:scale(1.05);
+}
+
+.page-btn{
+    display:inline-block;
+    margin-top:10px;  
+    padding:15px 40px;
+    background:#355E3B;
+    color:white;
+    border-radius:30px;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:bold;
+    transition:0.3s;
+
+}
+
+.page-btn:hover{
+    background:#9FE870;
+    color:#0b3d2e;
+    transform:scale(1.05);
+}
+
+.explore-btn-container{
+    width:100%;
+    display:flex;
+    justify-content:flex-end;
+    margin-top:5px; 
+    padding-right:80px;   
+}
+
+
+/* ROLE PAGE */
+.role-page{
+    min-height:100vh;
+    background-image: url("images/role background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding:15px 80px;
+}
+
+/* HERO SECTION */
+.role-hero{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:60px;
+    margin-top:60px;
+    margin-bottom:100px;
+}
+
+.role-text{
+    width:40%;
+    color:white;
+}
+
+.role-text h1{
+    font-size:65px;
+    color:#FFD700;
+    margin-bottom:25px;
+}
+
+.role-text p{
+    font-size:20px;
+    line-height:1.8;
+    margin-bottom:20px;
+    text-align:justify;
+}
+
+.role-image img{
+    width:750px;
+    height:550px;
+    object-fit:cover;
+    border-radius:25px;
+    border:5px solid #355E3B;
+}
+
+
+/* DAILY RESPONSIBILITIES */
+.task-section{
+    margin-top:80px;
+    text-align:center;
+}
+
+.task-section h2{
+    font-size:50px;
+    color:#9FE870;
+    margin-bottom:45px;
+}
+
+.task-container{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:40px;
+}
+
+.task-box{
+    background:rgba(0,0,0,0.75);
+    padding:30px;
+    border-radius:20px;
+    color:white;
+    min-height:500px;
+}
+
+.task-box img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+    border-radius:20px;
+    margin-bottom:20px;
+}
+
+.task-box h3{
+    font-size:24px;
+    color:#9FE870;
+    margin-bottom:15px;
+}
+
+.task-box p{
+    font-size:18px;
+    line-height:1.6;
+    text-align:justify;
+}
+
+/* food images */
+.food-images{
+    display:flex;
+    gap:10px;
+    margin-bottom:25px;
+    height:350px;
+}
+
+.food-images img{
+    width:48%;
+    height:350px;
+    object-fit:cover;
+    border-radius:20px;
+}
+
+.chicken-img{
+    object-position:center;
+}
+
+
+/* CHALLENGE SECTION */
+.challenge-section{
+    margin-top:150px;
+    display:flex;
+    justify-content:center;
+    padding-bottom:80px;
+}
+
+/* outer warning box */
+.warning-box{
+    width:1300px;
+    background: repeating-linear-gradient(
+        45deg,
+        #FFD700,
+        #FFD700 20px,
+        black 20px,
+        black 40px
+    );
+    padding:20px;
+    border-radius:20px;
+}
+
+/* top black header */
+.warning-header{
+    background:black;
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.warning-header h3{
+    color:#FFD700;
+    font-size:45px;
+    font-weight:bold;
+}
+
+/* content layout */
+.warning-content{
+    background:white;
+    border-radius:20px;
+    padding:40px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:65px;
+}
+
+/* left text */
+.warning-text{
+    width:70%;
+}
+
+.warning-text p{
+    font-size:22px;
+    line-height:1.8;
+    color:black;
+    text-align:justify;
+}
+
+/* right image */
+.warning-image{
+    width:250px;
+    height:250px;
+}
+
+.warning-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    object-position:center 35%;
+    transform:scale(1.2);
+    border-radius:50%;
+    border:8px solid #ff0000;
+}
+ 
+
+
+/* CONTRIBUTION SECTION */
+.contribution-section{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:70px;
+    margin-top:70px;
+}
+
+.contribution-image img{
+    width:450px;
+    height:450px;
+    object-fit:cover;
+    border-radius:25px;
+    border:5px solid #355E3B;
+}
+
+.contribution-text{
+    width:55%;
+    color:white;
+}
+
+.contribution-text h2{
+    font-size:55px;
+    color:#9FE870;
+    margin-bottom:40px;
+}
+
+.contribution-text p{
+    font-size:22px;
+    line-height:1.8;
+    margin-bottom:30px;
+    text-align:justify;
+}
+
+
+/* FAQ SECTION */
+.faq-section{
+    margin-top:120px;
+    padding-bottom:80px;
+}
+
+.faq-section h2{
+    font-size:50px;
+    color:#AAFF00;
+    margin-bottom:30px;
+    text-align:left;
+}
+
+.faq-intro{
+    color:white;
+    font-size:24px;
+    line-height:1.8;
+    max-width:1350px;
+    margin-bottom:50px;
+    text-align:left;
+}
+
+.faq-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+    gap:25px;
+}
+
+.faq-box{
+    background:white;
+    padding:30px;
+    border-radius:25px;
+    text-align:left;
+    min-height:270px;
+}
+
+/* question title */
+.faq-box h3{
+    color:#0B2E83;
+    font-size:22px;
+    margin-bottom:15px;
+}
+
+.faq-icon{
+    width:65px;
+    height:65px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:28px;
+    margin-bottom:20px;
+}
+
+.faq-icon.blue{
+    background:#A8D8FF;
+}
+
+.faq-icon.orange{
+    background:#FF6B35;
+}
+
+.faq-icon.yellow{
+    background:#FFC93C;
+}
+
+.faq-icon.teal{
+    background:#64D8CB;
+}
+
+/* answer */
+.faq-box p{
+    font-size:18px;
+    line-height:1.6;
+    color:black;
+}
+
+details summary{
+    cursor:pointer;
+    color:#FF6B35;
+    font-weight:bold;
+    margin-top:15px;
+    font-size:16px;
+}
+
+details p{
+    margin-top:15px;
+    color:black;
+    font-size:16px;
+    line-height:1.6;
+}
+
+/* FOOTER */
+.footer {
+    width: 100%;
+    margin: 40px auto 0 auto;
+    padding: 12px 0;
+
+    text-align: center;
+
+    border-top: 1px solid #9FE870; 
+
+    color: white;
+    font-size: 14px;
+    line-height: 1.8;
+
+    background: transparent;
+}
+
+/* spacing */
+.footer span {
+    margin: 0 10px;
+}
+
+/* divider */
+.footer .divider {
+    color: #9FE870;
+}
+
+/* icon */
+.footer a,
+.footer a:visited {
+    color: white;
+    text-decoration: none;
+    margin: 0 6px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+/* hover */
+.footer a:hover {
+    color: #9FE870;
+    transform: scale(1.1);
+}

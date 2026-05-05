@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<section class="about-page">
+
+    <!-- Header -->
+    <header class="top-header">
+
+        <div class="logo">
+            Snake Keeper Portfolio
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="role.html">Role</a>
+        </nav>
+
+    </header>
+
+    <hr>
+
+    <!-- About Intro Section -->
+    <div class="about-intro">
+
+        <div class="about-image">
+            <img src="images/about me.jpg" alt="about me">
+        </div>
+
+        <div class="about-text">
+            <h1>My Journey</h1>
+
+            <p>
+                I chose this career because I have always been interested 
+                in exotic animals, especially reptiles. At the same time, 
+                I wanted a stable job to support my family and earn a living.
+            </p>
+
+            <p>
+               Working with snakes is challenging because some species can be dangerous. 
+               At first, I felt nervous and unsure when handling them, but senior staff guided me step by step. 
+               Over time, I learned how to understand their behaviour and became more confident.
+           </p>
+        
+       </div>
+
+    </div>
+
+    <!-- Cards Section -->
+    <div class="about-cards">
+
+        <div class="card">
+            <h2>Training Background</h2>
+            <p>
+              I had no formal training before joining Taman Ular Perlis. 
+              Most of my skills were learned from senior staff who taught 
+              me how to handle snakes safely and care for them properly.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Fear vs Confidence</h2>
+            <p>
+             I was afraid before and still feel nervous sometimes 
+             because working with snakes can be risky. However, 
+             with more practice and experience, I became more confident.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>What I Like Most About My Job </h2>
+            <p>
+                I enjoy working closely with snakes every day. 
+                It feels special because not many people are comfortable handling them, 
+                and I also enjoy learning more about animal behaviour through this job.
+            </p>
+        </div>
+
+    </div>
+
+<!-- Gallery Title + Description -->
+<h1 class="gallery-title">Life With Reptiles</h1>
+
+<p class="gallery-text">
+Working at Taman Ular Perlis allows me to interact with many different reptile species every day. 
+Each snake has its own behaviour, habitat needs, and level of risk, which makes my job both challenging and interesting. 
+Some are calm and easier to handle, while others require extra caution and experience. 
+Through caring for these reptiles, I continue learning more about wildlife and their unique behaviours.
+</p>
+
+<div class="about-gallery">
+<div class="snake-item">
+    <img src="images/white monocled cobra.jpg" alt="White Cobra">
+    <h3>White Monocled Cobra</h3>
+    <p>This snake is a rare variation of the monocled cobra with a unique white appearance. 
+        It is highly venomous and must be handled with extreme caution.
+    </p>
+</div>
+
+<div class="snake-item">
+    <img src="images/golden python.jpg" alt="Golden Python">
+    <h3>Golden Python</h3>
+    <p>This python is non-venomous and known for its unique golden colour. 
+        It is generally calm but still requires proper handling because of its size.
+    </p>
+</div>
+
+<div class="snake-item">
+    <img src="images/king cobra.jpg" alt="King Cobra">
+    <h3>King Cobra</h3>
+    <p>The king cobra is the longest venomous snake in the world. 
+        It is highly dangerous and requires strict safety procedures when handled.
+    </p>
+</div>
+
+<div class="snake-item">
+    <img src="images/python.jpg" alt="Python">
+    <h3>Reticulated Python</h3>
+    <p>The reticulated python is one of the longest snakes in the world. 
+        It is very strong and requires experienced handlers during feeding or cleaning.
+    </p>
+</div>
+
+<div class="snake-item">
+    <img src="images/monocled cobra.jpg" alt="Monocled Cobra">
+    <h3>Monocled Cobra</h3>
+    <p>This cobra is recognized by the circular marking on its hood. 
+        It is highly venomous and commonly found in Southeast Asia.
+    </p>
+</div>
+
+<div class="snake-item">
+    <img src="images/green snakes.jpg" alt="Red-tailed green ratsnake">
+    <h3>Red-tailed Green Ratsnake</h3>
+    <p>This snake is known for its bright green body and excellent camouflage in trees. 
+        It is fast-moving and usually found in forested areas.
+    </p>
+</div>
+
+</div> 
+
+
+<div class="explore-btn-container">
+    <a href="role.html" class="page-btn">Explore My Role →</a>
+</div>
+
+<footer class="footer">
+
+    <span>Passion for reptiles. Respect for nature.</span>
+
+    <span class="divider">|</span>
+
+    <span>&copy; 2026 Snake Keeper Portfolio</span>
+
+    <span class="divider">|</span>
+
+    <span class="footer-icons">
+        <a href="https://www.facebook.com/share/1ENZtrsbz2/" target="_blank">
+            <i class="fa-brands fa-facebook"></i>
+        </a>
+
+        <a href="https://www.tiktok.com/@yus_perlis?_r=1&_t=ZS-95q2NFkeBHz" target="_blank">
+            <i class="fa-brands fa-tiktok"></i>
+        </a>
+    </span>
+
+</footer>
+
+
+</section>
+
+</body>
+</html>
